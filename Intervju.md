@@ -22,4 +22,19 @@
 
 12. Da li imate neke specifične zahtjeve za razvoj aplikacije? 
 
+
+***
+Odgovori na pitanja:
+1. Ime, prezime, adresa, te detaljan opis svih prestupa.
+2. Ime, prezime, adresa, datum rođenja, država rođenja, JMBG.
+3. Da.
+4. Da.
+5. Email i password. Također potrebno je vršiti validaciju na način da email mora biti u ispravnom formatu te password mora imati minimalno jedno veliko slovo, jedan broj, jedan specijalni znak, te ukupno minimalno 8 karaktera.
+6. Potrebno je omogućiti pretragu, kriteriji te pretrage su prepušteni Vama na izbor.
+7. Nije moguće obrisati rekorde. Moguća je pretraga (prethodnim odgovorom definisano), dodavanje rekorda, editovanje rekorda.
+8. Potrebno je omogućiti kreiranje izvještaja o odabranom prestupniku. Izvještaji trebaju posjedovati sve podatke prestupnika i sve prestupe.
+9. Potreban je detaljan opis prekršaja, vrijeme prekršaja, sankcije. Ostali podaci ostavljeni su Vama na izbor.
+10. Aplikacija ne treba određivati kazne.
+11. Da. Potrebno je omogućiti korištenje apliakcije na dva jezika, bosankom i engleskom.
+12. Ne.
  
